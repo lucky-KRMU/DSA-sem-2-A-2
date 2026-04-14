@@ -43,16 +43,45 @@ class DynamicArray:
         print(self.array)
             
 
-listArr = DynamicArray()
-listArr.append(10)
-listArr.append(9)
-listArr.append(8)
-listArr.append(7)
-listArr.append(6)
-listArr.append(5)
-listArr.append(8)
-listArr.print_array()
-listArr.pop()
-listArr.print_array()
+# listArr = DynamicArray()
+# listArr.append(10)
+# listArr.append(9)
+# listArr.append(8)
+# listArr.append(7)
+# listArr.append(6)
+# listArr.append(5)
+# listArr.append(8)
+# listArr.print_array()
+# listArr.pop()
+# listArr.print_array()
                 
             
+# Task - 2
+            
+class Node:
+    def __init__(self, data=None, next=None):
+        self.data = data
+        self.next = next
+
+class SinglyLinkedList:
+    def __init__(self, data):
+        self.head = Node(data)
+    
+    def insert_at_beginning(self, data):
+        temp = Node(data, self.head)
+        temp_head = self.head
+        temp.next = temp_head
+        self.head = temp
+    
+    def traverse(self):
+        temp = self.head
+        print("Head: ",temp.data)
+        while temp.next != None:
+            print(temp.data)
+            temp = temp.next
+
+Sll = SinglyLinkedList(10)
+Sll.traverse()
+print("==")
+Sll.insert_at_beginning(5)   
+Sll.traverse()         
