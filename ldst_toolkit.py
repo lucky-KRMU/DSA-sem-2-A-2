@@ -57,6 +57,8 @@ class DynamicArray:
                 
             
 # Task - 2
+
+# (A)
             
 class Node:
     def __init__(self, data=None, next=None):
@@ -66,6 +68,14 @@ class Node:
 class SinglyLinkedList:
     def __init__(self):
         self.head = None
+        
+        
+    def insert_at_beginning(self, data):
+        if self.head == None:
+            self.head = Node(data)
+        else:
+            temp = Node(data, self.head)
+            self.head = temp
     
     def insert_at_end(self, data):
         
@@ -78,9 +88,7 @@ class SinglyLinkedList:
             while temp.next is not None:
                 temp = temp.next
             temp.next = Node(data)
-            
-            
-            
+                
     
     def traverse(self):
         if self.head == None:
@@ -96,8 +104,14 @@ Sll = SinglyLinkedList()
 Sll.insert_at_end(10)
 Sll.insert_at_end(20)
 Sll.insert_at_end(30)
+print("before adding")
+Sll.traverse()
+Sll.insert_at_beginning(44)
+print("after adding")
+Sll.traverse()
 Sll.insert_at_end(40)
 Sll.insert_at_end(50)
 Sll.insert_at_end(60)
 Sll.insert_at_end(70)
+print("final -->")
 Sll.traverse()
