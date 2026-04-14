@@ -34,6 +34,11 @@ class DynamicArray:
             self.array[self.size] = x
             self.size += 1
     
+    def pop(self):
+        removed = self.array[self.size - 1]
+        self.array[self.size - 1] = None
+        print(removed)
+    
     def print_array(self):
         print(self.array)
             
@@ -46,6 +51,8 @@ listArr.append(7)
 listArr.append(6)
 listArr.append(5)
 listArr.append(8)
+listArr.print_array()
+listArr.pop()
 listArr.print_array()
                 
             
