@@ -64,24 +64,40 @@ class Node:
         self.next = next
 
 class SinglyLinkedList:
-    def __init__(self, data):
-        self.head = Node(data)
+    def __init__(self):
+        self.head = None
     
-    def insert_at_beginning(self, data):
-        temp = Node(data, self.head)
-        temp_head = self.head
-        temp.next = temp_head
-        self.head = temp
+    def insert_at_end(self, data):
+        
+        if self.head == None:
+            self.head = Node(data)
+            
+        else:
+            temp = self.head
+            
+            while temp.next is not None:
+                temp = temp.next
+            temp.next = Node(data)
+            
+            
+            
     
     def traverse(self):
-        temp = self.head
-        print("Head: ",temp.data)
-        while temp.next != None:
+        if self.head == None:
+            print("List is Empty")
+        else:
+            temp = self.head
             print(temp.data)
-            temp = temp.next
+            while temp.next is not None:
+                temp = temp.next
+                print(temp.data)
 
-Sll = SinglyLinkedList(10)
+Sll = SinglyLinkedList() 
+Sll.insert_at_end(10)
+Sll.insert_at_end(20)
+Sll.insert_at_end(30)
+Sll.insert_at_end(40)
+Sll.insert_at_end(50)
+Sll.insert_at_end(60)
+Sll.insert_at_end(70)
 Sll.traverse()
-print("==")
-Sll.insert_at_beginning(5)   
-Sll.traverse()         
