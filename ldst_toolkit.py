@@ -10,27 +10,28 @@ class DynamicArray:
         # Assuming that the initial capacity is 5
         self.capacity = capacity
         self.size = 0
-        self.array = []
+        self.array = [None] * self.capacity
+        
         
     def append(self, x):
         # Case 1: If the array is not full
         if self.size != self.capacity:
             # Appending and updating the x and the size respectively
-            self.array.append(x)
+            self.array[self.size] = x
             self.size += 1
         else :
             # Making the new array of twice the capacity
-            temp = DynamicArray(2*self.capacity)
+            temp = [None] * (2 * self.capacity)
             
             # Copying the elements from old array to the new one.
             for index in range(self.size):
-                temp.array[index] = self.array[index]
+                temp[index] = self.array[index]
             
             # Updating the actual array
-            self.array = temp.array
+            self.array = temp
             
             # Appending and updating the x and the size respectively
-            self.array.append(x)
+            self.array[self.size] = x
             self.size += 1
     
     def print_array(self):
