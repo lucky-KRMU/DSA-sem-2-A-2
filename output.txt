@@ -1,0 +1,28 @@
+=== TASK 1: DYNAMIC ARRAY TEST ===
+Appending 11 items:
+  [Resize Event] Capacity reached 2. Doubling...
+  [Resize Event] Capacity reached 4. Doubling...
+  [Resize Event] Capacity reached 8. Doubling...
+Final Array: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+Performing 3 pops:
+Updated Array: [1, 2, 3, 4, 5, 6, 7, 8]
+
+=== TASK 2A: SINGLY LINKED LIST TEST ===
+After insertions:
+30 -> 20 -> 10 -> 100 -> 200 -> 300
+After deleting 100:
+30 -> 20 -> 10 -> 200 -> 300
+
+=== TASK 2B: DOUBLY LINKED LIST TEST ===
+Initial DLL:
+A <-> B <-> C
+After inserting 'X' after 'B':
+A <-> B <-> X <-> C
+After deleting at position 1:
+A <-> X <-> C
+
+=== TASK 4: PARENTHESES CHECKER TEST ===
+Input: '([])' -> Result: Balanced
+Input: '([)]' -> Result: Not Balanced
+Input: '(((' -> Result: Not Balanced
+Input: '' -> Result: Balanced

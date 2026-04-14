@@ -178,7 +178,7 @@ def is_balanced(expr):
                 return False
     return s.peek() is None
 
-# --- REQUIRED TEST CASES RUNNER ---
+# For Testing
 if __name__ == "__main__":
     print("=== TASK 1: DYNAMIC ARRAY TEST ===")
     da = DynamicArray(2) # Start with small capacity  
